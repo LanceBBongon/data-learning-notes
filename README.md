@@ -5,7 +5,7 @@ A ready-to-go environment for learning data work in Python (pandas, NumPy, matpl
 ## Open in GitHub Codespaces (in the browser)
 1. On the repo page, click **Code → Codespaces → Create codespace on main**.
 2. Wait for setup to finish (packages install automatically).
-3. Open `notebooks/01_getting_started.ipynb`, pick the Python kernel, and run the cells.
+3. Open `notebooks/01_getting_started.ipynb`. If asked for a kernel, choose **Python 3.12 (data)** or `/usr/local/bin/python` (not `/usr/bin/python3`), then run the cells.
 
 ## Run locally (plain Python)
 ```bash

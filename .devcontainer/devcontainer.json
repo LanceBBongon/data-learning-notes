@@ -1,7 +1,7 @@
 {
   "name": "Python Data Lab",
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
-  "postCreateCommand": "pip install --user -r requirements.txt",
+  "postCreateCommand": "python -m pip install --user -r requirements.txt && python -m ipykernel install --user --name python3 --display-name 'Python 3.12 (data)'",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -15,5 +15,7 @@
       }
     }
   },
-  "forwardPorts": [8888]
+  "forwardPorts": [
+    8888
+  ]
 }
