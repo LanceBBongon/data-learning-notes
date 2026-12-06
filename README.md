@@ -9,6 +9,8 @@ A ready-to-go environment for learning data work in Python (pandas, NumPy, matpl
 
 ## Run locally (plain Python)
 ```bash
+git clone https://github.com/LanceBBongon/data-learning-notes.git
+cd data-learning-notes
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
